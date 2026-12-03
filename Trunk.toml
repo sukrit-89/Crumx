@@ -1,0 +1,8 @@
+[build]
+target = "web/index.html"
+dist = "dist"
+
+[[hooks]]
+stage = "pre_build"
+command = "npm"
+command_arguments = ["run", "build:bridge", "--prefix", "web"]

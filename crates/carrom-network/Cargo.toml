@@ -1,0 +1,12 @@
+[package]
+name = "carrom-network"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+carrom-core = { workspace = true }
+carrom-physics = { workspace = true }
+carrom-rules = { workspace = true }
+carrom-shared = { path = "../carrom-shared" }
+carrom-solana = { path = "../carrom-solana" }

@@ -1,0 +1,13 @@
+[package]
+name = "carrom-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bevy = { workspace = true }
+carrom-core = { workspace = true }
+carrom-physics = { workspace = true }
+carrom-rules = { workspace = true }
+carrom-network = { path = "../carrom-network" }
+carrom-solana = { path = "../carrom-solana" }

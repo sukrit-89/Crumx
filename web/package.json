@@ -1,0 +1,17 @@
+{
+  "name": "carromx-web-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:bridge": "esbuild src/magicblock_bridge.ts --bundle --format=esm --platform=browser --outfile=src/magicblock_bridge.js"
+  },
+  "dependencies": {
+    "@magicblock-labs/ephemeral-rollups-sdk": "^0.18.0",
+    "@solana/web3.js": "^1.98.0",
+    "buffer": "^6.0.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

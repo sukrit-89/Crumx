@@ -1,0 +1,18 @@
+# Rust / Cargo
+/target/
+/programs/*/target/
+Cargo.lock
+
+# Trunk / WASM
+/dist/
+/web/src/magicblock_bridge.js
+
+# Node / Anchor
+node_modules/
+/web/node_modules/
+.anchor/
+test-ledger/
+
+# Logs & OS
+*.log
+.DS_Store

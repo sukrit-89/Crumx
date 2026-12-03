@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/carrom-core",
+    "crates/carrom-physics",
+    "crates/carrom-rules",
+    "crates/carrom-shared",
+    "crates/carrom-solana",
+    "crates/carrom-network",
+    "crates/carrom-client",
+]
+exclude = ["programs/carromx-program"]
+
+[profile.release]
+overflow-checks = true
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+carrom-core = { path = "crates/carrom-core" }
+carrom-physics = { path = "crates/carrom-physics" }
+carrom-rules = { path = "crates/carrom-rules" }
+serde = { version = "1.0", default-features = false, features = ["derive"] }
+sha2 = { version = "0.10", default-features = false }
+bevy = { version = "0.18", default-features = false, features = [
+    "bevy_asset",
+    "bevy_color",
+    "bevy_core_pipeline",
+    "bevy_gizmos",
+    "bevy_gizmos_render",
+    "bevy_render",
+    "bevy_sprite",
+    "bevy_sprite_render",
+    "bevy_state",
+    "bevy_text",
+    "bevy_ui",
+    "bevy_ui_render",
+    "bevy_window",
+    "bevy_winit",
+    "default_font",
+    "webgl2",
+    "x11",
+] }
